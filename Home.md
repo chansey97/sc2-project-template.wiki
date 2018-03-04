@@ -11,7 +11,9 @@ For example: when you create a catalog entry "CActorUnit - Marine" in StarCraft 
     </CActorUnit>
 </Catalog>
 ```
-How do you know what entry this entry inherits? One very inefficient way is: 
+How do you know what entry this entry inherits?
+
+One very inefficient way is: 
 
 1. Open ActorData.xml in your map, search and close
 2. Open ActorData.xml in mod Swarm, search and close
