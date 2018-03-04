@@ -80,4 +80,6 @@ Open the file which you want to analyze, eg: D:/TestMap.SC2Map/Base.SC2Data/Game
 
 Click the Execute XPath button on the XPath Builder View.
 
+Result:
+
 ![oxygenxml-xpath-result-view.PNG](oxygenxml-xpath-result-view.PNG)
