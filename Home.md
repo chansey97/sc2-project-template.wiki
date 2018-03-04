@@ -74,7 +74,7 @@ Copy all lines except the line beginning with declare namespace *** to XPath Bui
 
 ![oxygenxml-xpath-builder.PNG](oxygenxml-xpath-builder.PNG)
 
-Open the file which you want to analyze, eg: D:/TestMap.SC2Map/Base.SC2Data/GameData/ActorData.xml, select &lt;CActorUnit id = "Marine"&gt; (Must be XML element, not attribute)
+Open the file which you want to analyze, eg: D:/TestMap.SC2Map/Base.SC2Data/GameData/ActorData.xml, select &lt;CActorUnit id = "Marine"&gt; (Note: Must select XML element, not attribute)
 
 ![oxygenxml-select-cactorunit.PNG](oxygenxml-select-cactorunit.PNG)
 
