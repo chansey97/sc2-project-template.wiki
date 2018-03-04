@@ -1,10 +1,10 @@
 Welcome to the sc2-project-template wiki!
 
 ### Motivation
-When we create maps, we sometimes refer to other people's maps. 
+When creating maps, sometimes we want to refer to other people's maps.
 Especially in the development of more complex Campaign/Mod, may even go to the official Campaign/Mod. Official data organization is well organized, but due to the amount of data is too large, it is easy to get lost in the ocean of these data.
 
-For example: when you create a catalog entry "CActorUnit - Marine" in StarCraft DataEditor:
+For example: when you create a catalog entry "CActorUnit - Marine" in StarCraft Data Editor:
 ```
 <Catalog>
     <CActorUnit id="Marine">
