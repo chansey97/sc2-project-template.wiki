@@ -45,12 +45,12 @@ Add your map and mods folders to the project, and then the project view will be 
 
 Edit the configuration.xml  
 ```
-    <configuration>
-       <mod href="file:/D:/starcraft2-2.0.6.25180-extracted/mods/Core.SC2Mod/"/>
-       <mod href="file:/D:/starcraft2-2.0.6.25180-extracted/mods/Liberty.SC2Mod/"/>
-       <mod href="file:/D:/starcraft2-2.0.6.25180-extracted/mods/Swarm.SC2Mod/"/>
-       <mod href="file:/D:/TestMap.SC2Map/"/>
-    </configuration>
+<configuration>
+   <mod href="file:/D:/starcraft2-2.0.6.25180-extracted/mods/Core.SC2Mod/"/>
+   <mod href="file:/D:/starcraft2-2.0.6.25180-extracted/mods/Liberty.SC2Mod/"/>
+   <mod href="file:/D:/starcraft2-2.0.6.25180-extracted/mods/Swarm.SC2Mod/"/>
+   <mod href="file:/D:/TestMap.SC2Map/"/>
+</configuration>
 ```
 The mods path above represent parent mods, the mods below represent sub mods, and the last one are the map currently developing. (Order is important)
 
