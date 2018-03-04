@@ -54,7 +54,7 @@ Edit the configuration.xml
    <mod href="file:/D:/TestMap.SC2Map/"/>
 </configuration>
 ```
-The mods path above represent parent mods, the mods below represent sub mods, and the last one are the map currently developing. (Order is important)
+The mod above represents parent mod, the mod below represents sub mod, the last mod are the map currently developing. (Note: The order is important)
 
 Open XPath Builder View, select XPath 3.0 
 
