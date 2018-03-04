@@ -11,7 +11,7 @@ For example: when you create a catalog entry "CActorUnit - Marine" in StarCraft 
     </CActorUnit>
 </Catalog>
 ```
-How do you know the parent of this entry?
+How do you find the parent of this entry?
 
 One very inefficient way is: 
 
