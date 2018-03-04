@@ -60,7 +60,8 @@ Open XPath Builder View, select XPath 3.0
 
 In xquery folder there are three XQuery scripts:
 
-|--|--|--|
+| .xquery | description |
+|--|--|
 | entry-ancestor-or-self.xquery | Find ancestor-or-self of current entry |
 | entry-children.xquery | Find children of current entry |
 | entry-descendant.xquery | Find descendant of current entry |
